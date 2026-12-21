@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SolveIT Computer Solutions | IT support and Microsoft 365 in Northampton</title>
 <meta name="description" content="Local IT support for small businesses and home users in Northampton. Microsoft 365, networks and Wi-Fi, Windows troubleshooting and PC builds. Established 2002.">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#14232b; --muted:#4d5f68; --paper:#f6f8f7; --mist:#e2edeb;
-  --teal:#0b6f6e; --teal-dark:#08504f; --line:#cfdcd9; --white:#fff;
+  --ink:#1c1f22; --muted:#555b60; --paper:#faf9f8; --mist:#f0ecea;
+  --teal:#c8140b; --teal-dark:#9a0f08; --line:#ddd5d2; --white:#fff;
   --font:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
 }
 *{box-sizing:border-box}
@@ -22,7 +24,8 @@ a{color:var(--teal-dark)}
 .wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
 header{border-bottom:1px solid var(--line);background:var(--white)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.9rem;padding-bottom:.9rem;flex-wrap:wrap}
-.brand{font-weight:800;font-size:1.2rem;text-decoration:none;color:var(--ink)}
+.brand{display:block;line-height:0}
+.brand img{display:block;max-width:100%;height:auto}
 nav{display:flex;gap:1.25rem;flex-wrap:wrap}
 nav a{text-decoration:none;color:var(--muted);font-weight:500}
 nav a:hover{color:var(--teal-dark)}
@@ -34,7 +37,7 @@ h1{font-size:clamp(2.2rem,6vw,3.9rem);line-height:1.05;letter-spacing:-.025em;ma
 .path strong{display:block;font-size:1.15rem}
 .path span{color:var(--muted);font-size:.95rem}
 .path:hover{background:var(--ink);color:var(--white)}
-.path:hover span{color:#c9d8d5}
+.path:hover span{color:#d9d4d1}
 section{padding:3.5rem 0;border-top:1px solid var(--line)}
 section.alt{background:var(--mist)}
 h2{font-size:clamp(1.6rem,3.5vw,2.2rem);letter-spacing:-.015em;line-height:1.15;margin:0 0 .6rem}
@@ -46,14 +49,16 @@ h3{font-size:1.1rem;margin:0 0 .3rem}
 .steps li{counter-increment:s;padding-top:.9rem;border-top:4px solid var(--teal)}
 .steps li::before{content:"Step " counter(s);display:block;font-weight:700;color:var(--teal-dark);font-size:.9rem;margin-bottom:.2rem}
 .steps p{margin:.2rem 0 0;color:var(--muted)}
-.about{max-width:40rem}
+.about-grid{display:grid;grid-template-columns:minmax(0,40rem) minmax(0,22rem);gap:2.5rem;align-items:start}
+.about-logo{width:100%;max-width:22rem;height:auto;display:block;border:1px solid var(--line);border-radius:.4rem;background:#fff}
+@media (max-width:48rem){.about-grid{grid-template-columns:1fr}.about-logo{max-width:20rem}}
 .contact-box{background:var(--ink);color:var(--white);border-radius:.5rem;padding:2rem}
 .contact-box h2{color:var(--white)}
-.contact-box p{color:#c9d8d5;max-width:36rem}
+.contact-box p{color:#d9d4d1;max-width:36rem}
 .contact-box a{color:var(--white)}
 .details{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin:1.5rem 0 0;padding:0;list-style:none}
 .details li{font-size:1.15rem;font-weight:700}
-.details small{display:block;font-weight:400;color:#c9d8d5;font-size:.9rem}
+.details small{display:block;font-weight:400;color:#d9d4d1;font-size:.9rem}
 .btn{display:inline-block;background:var(--white);color:var(--ink);font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:.4rem;margin-top:1.5rem}
 .btn:hover{background:var(--mist)}
 footer{padding:2rem 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
@@ -63,7 +68,7 @@ footer{padding:2rem 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
 <body>
 <header>
   <div class="wrap">
-    <a class="brand" href="#top">SolveIT Computer Solutions</a>
+    <a class="brand" href="#top"><img src="solveit-header.png" width="245" height="36" alt="SolveIT Computer Solutions"></a>
     <nav aria-label="Main">
       <a href="#business">Business</a>
       <a href="#home">Home</a>
@@ -131,11 +136,16 @@ footer{padding:2rem 0;color:var(--muted);font-size:.9rem;border-top:1px solid va
   </section>
 
   <section id="about">
-    <div class="wrap about">
+    <div class="wrap">
       <h2>About</h2>
+      <div class="about-grid">
+      <div>
       <p>I have run SolveIT Computer Solutions in Northampton since February 2002, supporting local businesses and households, so I have seen Windows support change a lot over more than twenty years.</p>
       <p>Today my main focus for businesses is Microsoft 365: admin, Exchange Online, SharePoint Online, Entra and Purview. I also have long experience with Windows Server 2019 and Exchange Server, which helps when moving a business from on-premises systems to the cloud.</p>
       <p>I build custom PCs, set up networks from new, audit and improve existing ones, and configure Wi-Fi. My hardware experience includes Netgear, TP-Link and DrayTek.</p>
+      </div>
+      <img class="about-logo" src="solveit-logo.jpg" width="800" height="315" alt="SolveIT Computer Solutions. We'll take care of the Demons!">
+      </div>
     </div>
   </section>
 
